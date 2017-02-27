@@ -1,5 +1,9 @@
 Documentation and Helpful Resources:
 
+Everything is Javascript!!!
+"this" in JavaScript: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this
+
+
 Explanation of how application is structured: https://www.fullstackreact.com/articles/using-create-react-app-with-a-server/
 Example: https://github.com/fullstackreact/food-lookup-demo
 
@@ -21,3 +25,9 @@ Common things you need:
 Our database server is Express. Documentation: https://expressjs.com/en/api.html
 getting parameters: https://scotch.io/tutorials/use-expressjs-to-get-url-and-post-parameters
 
+
+Frontend:
+We're using React JS from Facebook
+Documentation: https://facebook.github.io/react/docs/hello-world.html
+React Developer Tools for chrome: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en
+SVG maker if we want pretty icon things: http://editor.method.ac/
