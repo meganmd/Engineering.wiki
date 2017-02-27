@@ -1,0 +1,23 @@
+Documentation and Helpful Resources:
+
+Explanation of how application is structured: https://www.fullstackreact.com/articles/using-create-react-app-with-a-server/
+Example: https://github.com/fullstackreact/food-lookup-demo
+
+We are running Node JS backend with SQLite database and Express server.
+
+Introduction to Node: https://www.tutorialspoint.com/nodejs/index.htm
+Common things you need:
+ * Run "npm install" inside Engineering and inside react-practice to fix dependencies.
+ * You can run a single Javascript file with the command "node myjavascriptfile.js"
+ * Package.json has configuration, including a list of the dependencies.
+ * If you want to add a library, run "npm install library-you-want-to-add --save" The save flag makes sure your new dependency is in the package.json
+
+We're using the sqlite3 Node library to access our database. API documentation: https://github.com/mapbox/node-sqlite3/wiki/API
+Common things you need:
+ * db.run is for any command you don't need to return output from. Insert, update, delete, drop table, create table.
+ * db.get gets the first row of a select.
+ * db.all gets all rows of a select. 
+
+Our database server is Express. Documentation: https://expressjs.com/en/api.html
+getting parameters: https://scotch.io/tutorials/use-expressjs-to-get-url-and-post-parameters
+
