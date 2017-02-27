@@ -28,6 +28,6 @@ getting parameters: https://scotch.io/tutorials/use-expressjs-to-get-url-and-pos
 
 Frontend:
 We're using React JS from Facebook
-Documentation: https://facebook.github.io/react/docs/hello-world.html
-React Developer Tools for chrome: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en
-SVG maker if we want pretty icon things: http://editor.method.ac/
+* Documentation: https://facebook.github.io/react/docs/hello-world.html
+* React Developer Tools for chrome: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en
+* SVG maker if we want pretty icon things: http://editor.method.ac/
