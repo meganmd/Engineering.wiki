@@ -31,3 +31,10 @@ We're using React JS from Facebook
 * Documentation: https://facebook.github.io/react/docs/hello-world.html
 * React Developer Tools for chrome: https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en
 * SVG maker if we want pretty icon things: http://editor.method.ac/
+
+Jest and Enzyme (testing components):
+We're using Jest from Facebook
+* Documentation: https://facebook.github.io/jest/docs/getting-started.html#content
+* Helpful tutorial: https://www.sitepoint.com/test-react-components-jest/
+We're also using enzyme from Airbnb, which makes testing components easier
+* Documentation: http://airbnb.io/enzyme/index.html
